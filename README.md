@@ -36,20 +36,20 @@ Also: Sidekiq, Redpanda, RSpec, RuboCop, RubyCritic
 
 ```text
 💬 Programming Languages: 
-Ruby                     7 hrs 30 mins       █████████████░░░░░░░░░░░░   53.93 % 
-C#                       2 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
-Other                    53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
-Markdown                 52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.24 % 
-YAML                     49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
+Ruby                     6 hrs 32 mins       █████████████░░░░░░░░░░░░   52.87 % 
+C#                       2 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
+Other                    51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.93 % 
+Markdown                 50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.79 % 
+JSON                     48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
 
 🔥 Editors: 
-VS Code                  10 hrs 3 mins       ██████████████████░░░░░░░   72.22 % 
-Claude Code              3 hrs 44 mins       ███████░░░░░░░░░░░░░░░░░░   26.88 % 
-Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.91 % 
+VS Code                  8 hrs 32 mins       █████████████████░░░░░░░░   69.09 % 
+Claude Code              3 hrs 41 mins       ███████░░░░░░░░░░░░░░░░░░   29.89 % 
+Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
 ```
 
 
- Last Updated on 29/11/2026 22:56:34 UTC
+ Last Updated on 01/12/2026 07:25:30 UTC
 <!--END_SECTION:waka-->
 
 ## Connect
