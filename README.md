@@ -30,26 +30,25 @@ Also: Sidekiq, Redpanda, RSpec, RuboCop, RubyCritic
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-326%20hrs%207%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-327%20hrs%2018%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Ruby                     5 hrs 25 mins       ███████████████░░░░░░░░░░   58.67 % 
-C#                       58 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
-Other                    48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
-Git Config               41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 % 
-YAML                     38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.01 % 
+Ruby                     3 hrs 47 mins       █████████████░░░░░░░░░░░░   52.35 % 
+YAML                     49 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.46 % 
+JSON                     44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
+Git Config               41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
+Other                    32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.48 % 
 
 🔥 Editors: 
-VS Code                  6 hrs               ████████████████░░░░░░░░░   65.00 % 
-Claude Code              3 hrs 6 mins        ████████░░░░░░░░░░░░░░░░░   33.63 % 
-Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.37 % 
+VS Code                  5 hrs 20 mins       ██████████████████░░░░░░░   73.62 % 
+Claude Code              1 hr 54 mins        ███████░░░░░░░░░░░░░░░░░░   26.38 % 
 ```
 
 
- Last Updated on 03/12/2026 18:33:13 UTC
+ Last Updated on 04/12/2026 23:35:53 UTC
 <!--END_SECTION:waka-->
 
 ## Connect
