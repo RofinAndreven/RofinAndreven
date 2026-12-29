@@ -36,19 +36,19 @@ Also: Sidekiq, Redpanda, RSpec, RuboCop, RubyCritic
 
 ```text
 💬 Programming Languages: 
-C#                       1 hr 35 mins        ████████░░░░░░░░░░░░░░░░░   32.30 % 
-Ruby                     1 hr 31 mins        ████████░░░░░░░░░░░░░░░░░   30.93 % 
-Markdown                 54 mins             █████░░░░░░░░░░░░░░░░░░░░   18.39 % 
-JSON                     36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.24 % 
-Other                    7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
+Ruby                     4 hrs 8 mins        ██████████████████░░░░░░░   73.51 % 
+YAML                     30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.99 % 
+Markdown                 26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.80 % 
+JSON                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
+C#                       10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.18 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 32 mins       █████████████░░░░░░░░░░░░   51.74 % 
-Claude Code              2 hrs 22 mins       ████████████░░░░░░░░░░░░░   48.26 % 
+VS Code                  3 hrs 45 mins       █████████████████░░░░░░░░   66.73 % 
+Claude Code              1 hr 52 mins        ████████░░░░░░░░░░░░░░░░░   33.27 % 
 ```
 
 
- Last Updated on 27/12/2026 21:11:00 UTC
+ Last Updated on 29/12/2026 00:49:32 UTC
 <!--END_SECTION:waka-->
 
 ## Connect
